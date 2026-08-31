@@ -1,0 +1,34 @@
+[
+ {
+  "order_status": "delivered",
+  "count": 96478
+ },
+ {
+  "order_status": "shipped",
+  "count": 1107
+ },
+ {
+  "order_status": "canceled",
+  "count": 625
+ },
+ {
+  "order_status": "unavailable",
+  "count": 609
+ },
+ {
+  "order_status": "invoiced",
+  "count": 314
+ },
+ {
+  "order_status": "processing",
+  "count": 301
+ },
+ {
+  "order_status": "created",
+  "count": 5
+ },
+ {
+  "order_status": "approved",
+  "count": 2
+ }
+]

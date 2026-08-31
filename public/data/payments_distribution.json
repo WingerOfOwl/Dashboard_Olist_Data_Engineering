@@ -1,0 +1,22 @@
+[
+ {
+  "payment_type": "credit_card",
+  "count": 76795
+ },
+ {
+  "payment_type": "boleto",
+  "count": 19784
+ },
+ {
+  "payment_type": "voucher",
+  "count": 5775
+ },
+ {
+  "payment_type": "debit_card",
+  "count": 1529
+ },
+ {
+  "payment_type": "not_defined",
+  "count": 3
+ }
+]

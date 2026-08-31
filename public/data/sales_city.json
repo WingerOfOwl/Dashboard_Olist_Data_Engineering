@@ -1,0 +1,302 @@
+[
+ {
+  "customer_city": "sao paulo",
+  "customer_state": "SP",
+  "total_orders": 15402,
+  "total_revenue": 1914924.54
+ },
+ {
+  "customer_city": "rio de janeiro",
+  "customer_state": "RJ",
+  "total_orders": 6834,
+  "total_revenue": 992538.86
+ },
+ {
+  "customer_city": "belo horizonte",
+  "customer_state": "MG",
+  "total_orders": 2750,
+  "total_revenue": 355611.13
+ },
+ {
+  "customer_city": "brasilia",
+  "customer_state": "DF",
+  "total_orders": 2116,
+  "total_revenue": 301920.25
+ },
+ {
+  "customer_city": "curitiba",
+  "customer_state": "PR",
+  "total_orders": 1510,
+  "total_revenue": 211738.06
+ },
+ {
+  "customer_city": "porto alegre",
+  "customer_state": "RS",
+  "total_orders": 1372,
+  "total_revenue": 190562.08
+ },
+ {
+  "customer_city": "campinas",
+  "customer_state": "SP",
+  "total_orders": 1429,
+  "total_revenue": 187844.53
+ },
+ {
+  "customer_city": "salvador",
+  "customer_state": "BA",
+  "total_orders": 1238,
+  "total_revenue": 181104.42
+ },
+ {
+  "customer_city": "guarulhos",
+  "customer_state": "SP",
+  "total_orders": 1178,
+  "total_revenue": 144268.39
+ },
+ {
+  "customer_city": "niteroi",
+  "customer_state": "RJ",
+  "total_orders": 845,
+  "total_revenue": 117907.12
+ },
+ {
+  "customer_city": "goiania",
+  "customer_state": "GO",
+  "total_orders": 687,
+  "total_revenue": 106111.17
+ },
+ {
+  "customer_city": "sao bernardo do campo",
+  "customer_state": "SP",
+  "total_orders": 928,
+  "total_revenue": 104540.99
+ },
+ {
+  "customer_city": "santos",
+  "customer_state": "SP",
+  "total_orders": 706,
+  "total_revenue": 98777.09
+ },
+ {
+  "customer_city": "fortaleza",
+  "customer_state": "CE",
+  "total_orders": 650,
+  "total_revenue": 97868.06
+ },
+ {
+  "customer_city": "santo andre",
+  "customer_state": "SP",
+  "total_orders": 792,
+  "total_revenue": 92028.6
+ },
+ {
+  "customer_city": "recife",
+  "customer_state": "PE",
+  "total_orders": 612,
+  "total_revenue": 89803.01
+ },
+ {
+  "customer_city": "florianopolis",
+  "customer_state": "SC",
+  "total_orders": 565,
+  "total_revenue": 85925.99
+ },
+ {
+  "customer_city": "osasco",
+  "customer_state": "SP",
+  "total_orders": 742,
+  "total_revenue": 82157.86
+ },
+ {
+  "customer_city": "jundiai",
+  "customer_state": "SP",
+  "total_orders": 560,
+  "total_revenue": 81310.3
+ },
+ {
+  "customer_city": "belem",
+  "customer_state": "PA",
+  "total_orders": 441,
+  "total_revenue": 80078.49
+ },
+ {
+  "customer_city": "sao jose dos campos",
+  "customer_state": "SP",
+  "total_orders": 686,
+  "total_revenue": 78650.94
+ },
+ {
+  "customer_city": "sorocaba",
+  "customer_state": "SP",
+  "total_orders": 624,
+  "total_revenue": 76551.76
+ },
+ {
+  "customer_city": "ribeirao preto",
+  "customer_state": "SP",
+  "total_orders": 508,
+  "total_revenue": 65637.01
+ },
+ {
+  "customer_city": "juiz de fora",
+  "customer_state": "MG",
+  "total_orders": 426,
+  "total_revenue": 65140.77
+ },
+ {
+  "customer_city": "nova iguacu",
+  "customer_state": "RJ",
+  "total_orders": 439,
+  "total_revenue": 60234.09
+ },
+ {
+  "customer_city": "campo grande",
+  "customer_state": "MS",
+  "total_orders": 315,
+  "total_revenue": 57121.67
+ },
+ {
+  "customer_city": "joao pessoa",
+  "customer_state": "PB",
+  "total_orders": 254,
+  "total_revenue": 53164.81
+ },
+ {
+  "customer_city": "vitoria",
+  "customer_state": "ES",
+  "total_orders": 377,
+  "total_revenue": 53160.79
+ },
+ {
+  "customer_city": "sao goncalo",
+  "customer_state": "RJ",
+  "total_orders": 406,
+  "total_revenue": 52514.84
+ },
+ {
+  "customer_city": "piracicaba",
+  "customer_state": "SP",
+  "total_orders": 366,
+  "total_revenue": 52307.98
+ },
+ {
+  "customer_city": "mogi das cruzes",
+  "customer_state": "SP",
+  "total_orders": 379,
+  "total_revenue": 52007.78
+ },
+ {
+  "customer_city": "barueri",
+  "customer_state": "SP",
+  "total_orders": 429,
+  "total_revenue": 51328.35
+ },
+ {
+  "customer_city": "sao luis",
+  "customer_state": "MA",
+  "total_orders": 348,
+  "total_revenue": 51026.91
+ },
+ {
+  "customer_city": "teresina",
+  "customer_state": "PI",
+  "total_orders": 280,
+  "total_revenue": 49967.43
+ },
+ {
+  "customer_city": "contagem",
+  "customer_state": "MG",
+  "total_orders": 423,
+  "total_revenue": 49542.22
+ },
+ {
+  "customer_city": "uberlandia",
+  "customer_state": "MG",
+  "total_orders": 372,
+  "total_revenue": 48551.97
+ },
+ {
+  "customer_city": "vila velha",
+  "customer_state": "ES",
+  "total_orders": 333,
+  "total_revenue": 48285.18
+ },
+ {
+  "customer_city": "sao jose do rio preto",
+  "customer_state": "SP",
+  "total_orders": 333,
+  "total_revenue": 47070.55
+ },
+ {
+  "customer_city": "londrina",
+  "customer_state": "PR",
+  "total_orders": 303,
+  "total_revenue": 46465.26
+ },
+ {
+  "customer_city": "maceio",
+  "customer_state": "AL",
+  "total_orders": 246,
+  "total_revenue": 44702.48
+ },
+ {
+  "customer_city": "maua",
+  "customer_state": "SP",
+  "total_orders": 319,
+  "total_revenue": 43639.96
+ },
+ {
+  "customer_city": "bauru",
+  "customer_state": "SP",
+  "total_orders": 270,
+  "total_revenue": 39462.26
+ },
+ {
+  "customer_city": "cuiaba",
+  "customer_state": "MT",
+  "total_orders": 248,
+  "total_revenue": 39171.17
+ },
+ {
+  "customer_city": "praia grande",
+  "customer_state": "SP",
+  "total_orders": 306,
+  "total_revenue": 39158.38
+ },
+ {
+  "customer_city": "caxias do sul",
+  "customer_state": "RS",
+  "total_orders": 224,
+  "total_revenue": 38480.07
+ },
+ {
+  "customer_city": "maringa",
+  "customer_state": "PR",
+  "total_orders": 267,
+  "total_revenue": 37862.29
+ },
+ {
+  "customer_city": "indaiatuba",
+  "customer_state": "SP",
+  "total_orders": 278,
+  "total_revenue": 37334.1
+ },
+ {
+  "customer_city": "aracaju",
+  "customer_state": "SE",
+  "total_orders": 220,
+  "total_revenue": 36507.8
+ },
+ {
+  "customer_city": "serra",
+  "customer_state": "ES",
+  "total_orders": 285,
+  "total_revenue": 36357.33
+ },
+ {
+  "customer_city": "natal",
+  "customer_state": "RN",
+  "total_orders": 205,
+  "total_revenue": 35929.37
+ }
+]
